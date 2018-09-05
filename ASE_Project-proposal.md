@@ -1,5 +1,4 @@
 # Advance Software Engineering Project - Health Inspector
-This folder contains entire increments about the project
 
 **About the project:**
 
