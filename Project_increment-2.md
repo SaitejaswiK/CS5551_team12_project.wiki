@@ -25,7 +25,7 @@ The main aim of this phase is to provide an overview of the project and the task
 
 "Health Inspector" is a hybrid application with the fundamental plan to offer important rules to the client about their wellbeing. It basically focusses on finding the close-by specialists dependent on the clients area, giving the points of interest of the nourishment to be devoured dependent on the calories given by the client. In extra the client can ascertain his Body Mass Index (BMI) utilizing his weight and stature.
 
-For more information please click below [link](https://github.com/SaitejaswiK/CS5551_team12_project/blob/master/Increment%201/Documentation/ASE_phase1.pdf)  for complete documentation of Increment-1:
+For more information please click below [link](https://github.com/SaitejaswiK/CS5551_team12_project/blob/master/Increment%201/Documentation/ASE_phase1.pdf)  for complete documentation of Increment-2:
 
 **Technologies used:**
 
@@ -71,5 +71,40 @@ The class diagram of the project is as follows:
 
 **Implentation:**
 
+Initial Signup page 
+
+![](https://github.com/SaitejaswiK/CS5551_team12_project/blob/master/Android_increment%202/Documentation/7.jpeg)
+
+Login page: 
+
+The can can login into the application using 4 different ways 
+
+1. Using Google sign in
+
+2. Using Email sign in 
+
+3. Using mobile number
+
+4. As a guest sign in
+
+![](https://github.com/SaitejaswiK/CS5551_team12_project/blob/master/Android_increment%202/Documentation/6.jpeg)
+
+Home page when the user is successfully signed in.
+
+![](https://github.com/SaitejaswiK/CS5551_team12_project/blob/master/Android_increment%202/Documentation/5.jpeg)
+
+Search based on the specialization 
+
+![](https://github.com/SaitejaswiK/CS5551_team12_project/blob/master/Android_increment%202/Documentation/4.jpeg)
+
+![](https://github.com/SaitejaswiK/CS5551_team12_project/blob/master/Android_increment%202/Documentation/3.jpeg)
+
+Getting diet plan per day. 
+
+![](https://github.com/SaitejaswiK/CS5551_team12_project/blob/master/Android_increment%202/Documentation/2.jpeg)
+
+Calculating the BMI of the user
+
+![](https://github.com/SaitejaswiK/CS5551_team12_project/blob/master/Android_increment%202/Documentation/1.jpeg)
 
 
