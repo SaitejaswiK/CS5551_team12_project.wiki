@@ -124,6 +124,31 @@ In the third increment we have implemented displaying the nearby doctors.
 
 Instead of showing the user a single diet plan multiple diet plans have been shown, which is similar to a week’s plan.
 
+![](https://github.com/SaitejaswiK/CS5551_team12_project/blob/master/Increment-3/Documentation/1.jpeg)
+
+![](https://github.com/SaitejaswiK/CS5551_team12_project/blob/master/Increment-3/Documentation/2.jpeg)
+
+![](https://github.com/SaitejaswiK/CS5551_team12_project/blob/master/Increment-3/Documentation/3.jpeg)
+
+![](https://github.com/SaitejaswiK/CS5551_team12_project/blob/master/Increment-3/Documentation/4.jpeg)
+
+![](https://github.com/SaitejaswiK/CS5551_team12_project/blob/master/Increment-3/Documentation/5.jpeg)
+
+![](https://github.com/SaitejaswiK/CS5551_team12_project/blob/master/Increment-3/Documentation/6.jpeg)
+
+![](https://github.com/SaitejaswiK/CS5551_team12_project/blob/master/Increment-3/Documentation/7.jpeg)
+
+![](https://github.com/SaitejaswiK/CS5551_team12_project/blob/master/Increment-3/Documentation/8.jpeg)
+
+![](https://github.com/SaitejaswiK/CS5551_team12_project/blob/master/Increment-3/Documentation/9.jpeg)
+
+![](https://github.com/SaitejaswiK/CS5551_team12_project/blob/master/Increment-3/Documentation/10.jpeg)
+
+![](https://github.com/SaitejaswiK/CS5551_team12_project/blob/master/Increment-3/Documentation/11.jpeg)
+
+![](https://github.com/SaitejaswiK/CS5551_team12_project/blob/master/Increment-3/Documentation/12.jpeg)
+
+![](https://github.com/SaitejaswiK/CS5551_team12_project/blob/master/Increment-3/Documentation/13.jpeg)
 
 
 
