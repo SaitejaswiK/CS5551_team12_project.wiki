@@ -150,7 +150,6 @@ Instead of showing the user a single diet plan multiple diet plans have been sho
 
 ![](https://github.com/SaitejaswiK/CS5551_team12_project/blob/master/Increment-3/Documentation/13.jpeg)
 
-[Video URL](https://drive.google.com/drive/u/1/my-drive?ogsrc=32)
-
+[Video URL](https://drive.google.com/file/d/1NFoMwL2rEDXsxPP0KYr6R9eA2Q7F3hzF/view?usp=sharing)
 
 
