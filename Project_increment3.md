@@ -25,7 +25,7 @@ The main aim of this phase is to provide an overview of the project and the task
 
 "Health Inspector" is a hybrid application with the fundamental plan to offer important rules to the client about their wellbeing. It basically focusses on finding the close-by specialists dependent on the clients area, giving the points of interest of the nourishment to be devoured dependent on the calories given by the client. In extra the client can ascertain his Body Mass Index (BMI) utilizing his weight and stature.
 
-For more information please click below [link](https://github.com/SaitejaswiK/CS5551_team12_project/blob/master/Android_increment%202/Documentation/ASE_project_inc_2%20_edited.pdf)  for complete documentation of Increment-2:
+For more information please click below [link](https://github.com/SaitejaswiK/CS5551_team12_project/blob/master/Android_increment%202/Documentation/ASE_project_inc_2%20_edited.pdf)  for complete documentation of Increment-3:
 
 **Technologies used:**
 
