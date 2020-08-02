@@ -6,7 +6,7 @@ Team: 12
 
 ## Team Members:  
 
-Sai Tejaswi Koppuravuri 
+Sai Tejaswi K
 
 Lakshmana Kumar Mettu 
 
