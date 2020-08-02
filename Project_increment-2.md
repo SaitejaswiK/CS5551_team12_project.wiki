@@ -6,7 +6,7 @@
 
 **Team members :**
 
-Sai Tejaswi Koppuravuri (30)
+Sai Tejaswi K (30)
 
 Lakshmana Kumar Mettu (35)
 
